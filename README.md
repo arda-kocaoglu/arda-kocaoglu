@@ -1,40 +1,77 @@
-<div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:081426,50:16365C,100:2874B2&height=210&section=header&text=Arda%20Efe%20Kocaoglu&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20Student&descSize=19&descAlignY=60" alt="Arda Efe Kocaoğlu — Software Engineering Student"/>
-<a href="https://github.com/arda-kocaoglu"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=4488CC&center=true&vCenter=true&width=650&lines=Backend+Development+%7C+REST+APIs;Object-Oriented+Programming;Databases+%7C+Data+Structures;Open+to+Summer+2027+Internships" alt="Backend development, REST APIs, OOP, databases and data structures"/></a>
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-</div>
-👨‍💻 About Me | Hakkımda
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:081426,50:16365C,100:2874B2&amp;height=210&amp;section=header&amp;text=Arda%20Efe%20Kocao%C4%9Flu&amp;fontSize=43&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Software%20Engineering%20Student&amp;descSize=19&amp;descAlignY=60" alt="Arda Efe Kocaoğlu — Software Engineering Student" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;pause=1100&amp;color=4488CC&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Backend+Development+%7C+REST+APIs;Object-Oriented+Programming;Databases+%7C+Data+Structures;Open+to+Summer+2027+Internships" alt="Backend Development, REST APIs, OOP, Databases and Data Structures" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/arda-efe-kocaoglu"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/arda-kocaoglu"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+</p>
+
+## 👨‍💻 About Me | Hakkımda
+
 I'm a third-year Software Engineering student at Konya Technical University, interested in backend development, databases, object-oriented programming and systems programming. I enjoy building practical projects and improving my software development skills.
-Konya Teknik Üniversitesi Yazılım Mühendisliği 3. sınıf öğrencisiyim. Backend geliştirme, veri tabanı yönetimi ve nesne yönelimli programlama alanlarında akademik ve uygulamalı projeler geliştiriyorum. 2027 yaz dönemi staj fırsatlarıyla ilgileniyorum.
-🛠️ Tech Stack
-<div align="center">
-Programming Languages
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python&theme=dark" alt="C, C++, Java, JavaScript, Python"/>
-Web & Backend
-<img src="https://skillicons.dev/icons?i=html,css,nodejs,express&theme=dark" alt="HTML, CSS, Node.js, Express.js"/>
-Databases & Tools
-<img src="https://skillicons.dev/icons?i=mysql,redis,sqlite,docker,git,github,vscode,eclipse,qt&theme=dark&perline=9" alt="MySQL, Redis, SQLite, Docker, Git, GitHub, VS Code, Eclipse, Qt"/>
-</div>
-🚀 Featured Projects
-Project	Description	Technologies
-🍽️ Yemekhane Otomasyonu	Web-based cafeteria automation with reservations, sessions and database replication	Node.js, Express, MySQL, Redis, Docker
-🖥️ LabTakip	Laboratory issue tracking system — in development	Node.js, MySQL
-📦 Java Product Management	Console-based product and inventory management using OOP	Java, Eclipse
-📂 Academic & Personal Projects
-Project	Focus
-📚 Library Management System	C, queues, doubly circular linked lists, file operations
-🌐 Socket Programming	C++, Winsock, client-server communication
-📊 Statistics Project	Statistical calculations, correlation and regression
-🧩 Puzzle Game	C++, Qt, drag-and-drop puzzle mechanics
-🧠 Memory Game	C++, Qt, graphical game development
-🎮 Hangman Game	C++, Qt, SQLite
-📈 GitHub Activity
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=arda-kocaoglu&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arda-kocaoglu&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages in public repositories"/>
-</div>
-<div align="center">
-View all repositories · Connect on LinkedIn
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:081426,50:16365C,100:2874B2&height=100&section=footer" alt=""/>
-</div>
+
+Konya Teknik Üniversitesi Yazılım Mühendisliği 3. sınıf öğrencisiyim. Backend geliştirme, veri tabanı yönetimi ve nesne yönelimli programlama alanlarında akademik ve uygulamalı projeler geliştiriyorum.
+
+**Open to Summer 2027 internships | 2027 yaz dönemi staj fırsatlarına açığım.**
+
+---
+
+## 🛠️ Tech Stack
+
+<h4 align="center">Programming Languages</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,python&amp;theme=dark" alt="C, C++, Java, JavaScript, Python" />
+</p>
+
+<h4 align="center">Web &amp; Backend</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,nodejs,express&amp;theme=dark" alt="HTML, CSS, Node.js, Express.js" />
+</p>
+
+<h4 align="center">Databases &amp; Development Tools</h4>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,redis,sqlite,docker,git,github,vscode,eclipse,qt&amp;theme=dark&amp;perline=9" alt="MySQL, Redis, SQLite, Docker, Git, GitHub, VS Code, Eclipse, Qt" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| 🍽️ [Yemekhane Otomasyonu](https://github.com/arda-kocaoglu/yemekhane-otomasyonu) | Cafeteria automation with reservations, sessions and database replication | Node.js, Express, MySQL, Redis, Docker |
+| 🖥️ [LabTakip](https://github.com/arda-kocaoglu/LabTakip) | Laboratory issue tracking system (in development) | Node.js, MySQL |
+| 📦 [Java Product Management](https://github.com/arda-kocaoglu/java-product-management) | Console-based product and inventory management using OOP | Java, Eclipse |
+
+## 📂 Academic & Personal Projects
+
+| Project | Focus |
+| :--- | :--- |
+| 📚 [Library Management System](https://github.com/arda-kocaoglu/library-management-system) | C, queues, doubly circular linked lists, file operations |
+| 🌐 [Socket Programming](https://github.com/arda-kocaoglu/socket-programming) | C++, Winsock, client-server communication |
+| 📊 [Statistics Project](https://github.com/arda-kocaoglu/statistics-project) | Statistical calculations, correlation and regression |
+| 🧩 [Puzzle Game](https://github.com/arda-kocaoglu/puzzle-game) | C++, Qt, drag-and-drop puzzle mechanics |
+| 🧠 [Memory Game](https://github.com/arda-kocaoglu/memory-game) | C++, Qt, graphical game development |
+| 🎮 [Hangman Game](https://github.com/arda-kocaoglu/hangman-game) | C++, Qt, SQLite |
+
+---
+
+## 📈 GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=arda-kocaoglu&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arda-kocaoglu&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Most used languages in public repositories" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/arda-kocaoglu?tab=repositories">View all repositories</a> · <a href="https://www.linkedin.com/in/arda-efe-kocaoglu">Connect on LinkedIn</a>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:081426,50:16365C,100:2874B2&amp;height=100&amp;section=footer" alt="" />
+</p>
